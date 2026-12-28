@@ -4,7 +4,7 @@ Diva Touch is a fan-made app built on the work of several open-source projects.
 
 ## Diva Touch
 
-- The Android app: chart, mod, UI and SFX importing, and reading Project DIVA F dumps
+- The Android app: chart, mod, UI and SFX importing, and reading Project DIVA F Files
 - Project DIVA F support in the 3D engine, including F's own PS3 shaders translated to GLSL ES for Android and web
 
 ## 3D PV engine
