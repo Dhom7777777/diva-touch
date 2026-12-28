@@ -1,8 +1,8 @@
 # Diva Touch
 
-Project DIVA on your phone. Plays Future Tone, Mega Mix+ and F charts, with 3D PVs for F songs.
+Project DIVA for Android devices. Plays Future Tone, Mega Mix+ and F charts, with 3D PVs for F songs.
 
-Still early, so expect bugs. If something breaks, open an issue with your phone model and what you were doing.
+Still early, so expect bugs. 
 
 ## Building
 
