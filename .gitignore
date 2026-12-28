@@ -1,0 +1,13 @@
+/private/
+/app/generated/
+*.keystore
+*.jks
+*.pak
+signing.properties
+
+.gradle/
+build/
+local.properties
+__pycache__/
+*.apk
+*.zip
