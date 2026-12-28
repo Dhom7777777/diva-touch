@@ -3401,7 +3401,7 @@
     else {
       try { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([html], { type: 'text/html' })); a.download = 'PortableDIVA_3D_SelfTest.html'; document.body.appendChild(a); a.click(); msg = 'Report downloaded.'; } catch (e) { msg = 'Save failed: ' + e.message; }
     }
-    line.textContent = msg + '  Send that file to Claude.';
+    line.textContent = msg + '  Send that file to the developer.';
     sub.textContent = Object.entries(counts).map(([k, v]) => k + ': ' + v).join('  ·  ');
     btn.textContent = 'CLOSE';
     btn.onclick = () => window.parent.postMessage({ type: 'SELFTEST_CLOSE' }, '*');
